@@ -1,31 +1,158 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <!-- SEO (Serch Engine Optimizer) -->
-    <meta name="description" content="Catálogo de filems utilizando tecnologia HTML e CSS para organizar dados dos filmes em uma tabela">
+    <meta name="description"
+        content="Catálogo de filems utilizando tecnologia HTML e CSS para organizar dados dos filmes em uma tabela">
     <title>Catáogo de Filmes</title>
 
     <!-- Link CSS -->
-     <link rel="stylesheet" href="./src/css/main.css">
+    <link rel="stylesheet" href="./src/css/main.css">
 
 
 </head>
+
 <body>
     <!-- HEADER (Cabeçalho)-->
-     <header>
+    <header class="cabeçalho">
+        <h1>Star Wars - Uma história Skywalker</h1>
+        <p>Veja os filmes de uma das principais triologias da ficção</p>
+    </header>
 
-     </header>
+    <!-- MAIN (Conteúdo Principal) -->
+    <main>
 
-     <!-- MAIN (Conteúdo Principal) -->
-      <main>
-        
-      </main>
+        <!-- Primeiro conteudo -->
+        <table>
+            <thead>
+                <tr>
+                    <th colspan="4" class="table-alunos__title">Filmes Skywalker</th>
+                </tr>
 
-      <!-- FOOTER (Rodapé) -->
-       <footer>
+                <tr>
+                    <!-- Criar os cabeçalhos das linhas da tabela  th = table header-->
+                    <th class="table-alunos__cabecalho">Cartaz</th>
+                    <th class="table-alunos__cabecalho">Sinopse</th>
+                    <th class="table-alunos__cabecalho">Trailer</th>
+                    <th class="table-alunos__cabecalho">Atores</th>
+                    <th class="table-alunos__cabecalho">Data Lançamento</th>
+                    <th class="table-alunos__cabecalho">Período em cartaz</th>
+                    <th class="table-alunos__cabecalho">Sinopse Narrada</th>
+                </tr>
+            </thead>
 
-       </footer>
+            <tbody>
+                <!-- Criar uma linha na tabela tr = table row -->
+                <tr>
+                    <td><img src="./src/img/cartaz/star-wars__EP01.webp" alt=""></td>
+                    <td>Enquanto resgatam a Rainha Amidala, governante de um planeta pacífico invadido por forças
+                        ameaçadoras, os Cavaleiros Jedi Obi-Wan Kenobi e Qui-Gon Jinn descobrem Anakin Skywalker, uma
+                        criança prodígio de 9 anos excepcionalmente poderosa na Força.</td>
+                    <td><iframe width="560" height="315"
+                            src="https://www.youtube.com/embed/bD7bpG-zDJQ?si=O2ptqiOVFLy6FEI1"
+                            title="YouTube video player" frameborder="0"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                            referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></td>
+                    <td>Liam Neeson
+                        Ewan McGregor
+                        Natalie Portman
+                        Jake Lloyd</td>
+                    <td>24/06/1999</td>
+                    <td>Junho à Setembro de 1999</td>
+                    <td>audio</td>
+                </tr>
+
+                <!-- segundo conteudo -->
+            <tbody>
+                <!-- Criar uma linha na tabela tr = table row -->
+                <tr>
+                    <td><img src="./src/img/cartaz/star-wars__EP02.webp" alt=""></td>
+                    <td>Com a missão de proteger a Senadora Amidala, Anakin Skywalker descobre o seu amor por ela, do
+                        mesmo modo que vai conhecendo seu lado sombrio. Obi-Wan Kenobi descobre um exército de clones à
+                        medida que a Galáxia caminha para uma grande guerra.</td>
+                    <td><iframe width="560" height="315"
+                            src="https://www.youtube.com/embed/gYbW1F_c9eM?si=J6914nuB77yrNXJg"
+                            title="YouTube video player" frameborder="0"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                            referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></td>
+                    <td>Hayden Christense
+                        Ewan McGregor
+                        Natalie Portman
+                        Christopher Lee</td>
+                    <td>01/07/2002</td>
+                    <td>Julho à Setembro de 2002</td>
+                    <td>audio</td>
+                </tr>
+
+                <!-- terceiro conteudo -->
+            <tbody>
+                <!-- Criar uma linha na tabela tr = table row -->
+                <tr>
+                    <td><img src="./src/img/cartaz/star-wars__EP03.webp" alt=""></td>
+                    <td>As Guerras Clônicas estão em pleno andamento e Anakin Skywalker mantém um elo de lealdade com
+                        Palpatine, ao mesmo tempo em que luta para que seu casamento com Padmé Amidala não seja afetado
+                        por esta situação. Seduzido por promessas de poder, Anakin se aproxima cada vez mais de Darth
+                        Sidious até se tornar o temível Darth Vader. Juntos eles tramam um plano para aniquilar de uma
+                        vez por todas com os cavaleiros jedi.</td>
+                    <td><iframe width="560" height="315"
+                            src="https://www.youtube.com/embed/5UnjrG_N8hU?si=a4xb9rp3AIxMMzPf"
+                            title="YouTube video player" frameborder="0"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                            referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                    </td>
+                    <td>Hayden Christense
+                        Ewan McGregor
+                        Natalie Portman
+                    </td>
+                    <td>19/05/2005</td>
+                    <td>Maio à Agosto de 2005</td>
+                    <td>audio</td>
+                </tr>
+
+                <!-- Quarto conteudo -->
+
+                <tr>
+                    <th colspan="4" class="table-alunos__title">Próximos Lançamentos</th>
+                </tr>
+
+
+            <tbody>
+                <!-- Criar uma linha na tabela tr = table row -->
+                <tr>
+                    <td><img src="./src/img/cartaz/star-wars__StarFighter.webp" alt=""></td>
+                    <td>Em uma galáxia que ainda tenta se reerguer após a queda da Primeira Ordem, novos conflitos
+                        começam a surgir nos confins do espaço. Um piloto solitário, marcado pelas experiências de seu
+                        passado, vê seu destino mudar ao se envolver em uma jornada inesperada ao lado de um jovem
+                        garoto. Perseguidos por forças misteriosas e enfrentando perigos por mundos desconhecidos, ambos
+                        precisarão superar suas diferenças e descobrir a verdadeira força que os une. Enquanto antigos
+                        segredos vêm à tona e novas ameaças se aproximam, o destino da galáxia poderá depender de uma
+                        aliança improvável, dando início a uma aventura que colocará à prova a coragem, a esperança e o
+                        espírito daqueles que ainda acreditam na paz.</td>
+                    <td><iframe width="560" height="315"
+                            src="https://www.youtube.com/embed/-2--8j4JRcI?si=814a2MpEEewVZIB2"
+                            title="YouTube video player" frameborder="0"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                            referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                    </td>
+                    <td>Ryan Gosling
+                        Flynn Gray
+                        Mia Goth
+                        Matt Smith
+                    </td>
+                    <td>27/05/2027</td>
+                    <td>Maio de 2027</td>
+                    <td>audio</td>
+                </tr>
+
+    </main>
+
+    <!-- FOOTER (Rodapé) -->
+    <footer>
+
+    </footer>
 </body>
+
 </html>
