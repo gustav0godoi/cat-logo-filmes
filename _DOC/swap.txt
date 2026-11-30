@@ -1,0 +1,4 @@
+--------------------------------
+Tarefas prontas
+
+- Criar o projeto com estruturação json (npm init)
