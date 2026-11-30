@@ -1,4 +1,16 @@
---------------------------------
+-------------------------------------------
 Tarefas prontas
 
 - Criar o projeto com estruturação json (npm init)
+- Criar um repositório público no GitHub
+- Fazer comits utilizando os verbos corretos
+
+------------------------------------------------------
+Separação de arquivos por responsabilidades:
+------------------------------------------------------
+SRC --> Pasta 
+
+img--> Cartaz (imagens)
+
+
+audio --> Audio IA da transcrição (arquivo interno)
