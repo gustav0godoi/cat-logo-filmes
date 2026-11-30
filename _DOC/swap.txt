@@ -1,4 +1,4 @@
--------------------------------------------
+------------------------------------------------------
 Tarefas prontas
 
 - Criar o projeto com estruturação json (npm init)
@@ -14,3 +14,14 @@ img--> Cartaz (imagens)
 
 
 audio --> Audio IA da transcrição (arquivo interno)
+------------------------------------------------------
+Conteúdo:
+------------------------------------------------------
+ - Escolher os filmes (3 filmes + 1 lançamento)
+ - Escolher o cartaz (API - Placehold para layout)
+ - Procurar a sinópse 
+ - Procurar o Trailer 
+ - Atores 
+ - Data de Lançamento 
+ - Período em Cartaz 
+ - Narração da sinópse (Transcrever texto com IA)
