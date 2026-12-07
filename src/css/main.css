@@ -1,0 +1,50 @@
+.cabeçalho {
+    height: 150px;
+    text-align: center;
+    background-color: black;
+    border-radius: 10px 10px;  
+}
+
+.cabeçalho h1 {
+    color: gold;
+    padding: 20px;
+    font-family: 'Times New Roman';
+}
+
+.cabeçalho p {
+    color: white;
+    font-size: 20px;
+}
+
+table {
+    justify-content: center;
+}
+
+.table-alunos__title {
+    background-color: darkblue;
+    color: gold;
+    text-align: center;
+    padding: 30px;
+    font-size: 30px;
+    border-radius: 10px 10px;
+}
+
+.table-alunos__cabecalho {
+    background-color: black;
+    color: white;
+    border-radius: 10px 10px 0 0 ;
+}
+
+img {
+    width: 200px;
+}
+
+th, td {
+  border: 1px solid #ccc;
+  padding: 8px;
+}
+
+td {
+    text-align: center;
+    font-size: 18px;
+}
