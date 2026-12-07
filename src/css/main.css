@@ -1,28 +1,29 @@
+@import url(./reset.css);
+@import url(./design-system.css);
 
-@import url('https://fonts.googleapis.com/css2?family=Anton&display=swap');
 
 
  
  body {
-    background-color:cornsilk;
+    background-color:var(--color-bg);
  }
 
 .cabeçalho {
     height: 150px;
     text-align: center;
-    background-color: black;
+    background-color: var(--bg-color-primary);
     border-radius: 10px 10px;  
 }
 
 .cabeçalho h1 {
-    color: gold;
+    color: var(--color-primary);
     padding: 20px;
     font-family: "Anton";
     letter-spacing: 2px;
 }
 
 .cabeçalho p {
-    color: white;
+    color: var(--color-secondary);
     font-size: 25px;
 }
 
@@ -31,8 +32,8 @@ table {
 }
 
 .table-alunos__title {
-    background-color: darkblue;
-    color: gold;
+    background-color: var(--bg-color-secondary);
+    color: var(--color-primary);
     font-family: "Anton";
     letter-spacing: 2px;
     text-align: center;
@@ -43,7 +44,7 @@ table {
 
 .table-alunos__cabecalho {
     background-color: black;
-    color:rgb(248, 255, 205);
+    color:var(--color-tertiary);
     border-radius: 10px 10px 0 0 ;
     font-size: 25px;
 }
@@ -53,7 +54,7 @@ img {
 }
 
 th, td {
-  border: 1px solid #ccc;
+  border: 1px solid var(--border-color);
   padding: 8px;
 }
 
