@@ -1,89 +1,82 @@
-# 🎬 Catálogo de Filmes 2026
+🌌 Star Wars - Catálogo de Filmes (A Saga Skywalker)
 
-![HTML5](https://shields.io)
-![CSS3](https://shields.io)
-![Status](https://shields.io)
+Uma aplicação web estática desenvolvida com HTML5 e CSS3 que apresenta um catálogo interativo em formato de tabela sobre a trilogia prequela de Star Wars e futuros lançamentos da franquia.
 
-## 👨‍💻 Sobre o Projeto
+📋 Sobre o Projeto
 
-Este projeto foi desenvolvido como parte da minha jornada prática de aprendizado em desenvolvimento web front-end no curso de **Desenvolvimento de Sistemas**. 
+Este projeto foi criado com o objetivo de praticar a estruturação semântica de dados tabulares em HTML, a incorporação de mídias externas e locais (imagens, vídeos do YouTube e arquivos de áudio), além da organização modular de folhas de estilo utilizando variáveis CSS (Design System).
 
-Meu objetivo aqui foi ir além de uma página estática simples: busquei construir uma interface estruturada para organizar dados complexos e elementos multimídia de forma limpa, responsiva e acessível, aplicando na prática os padrões exigidos no mercado.
+✨ Funcionalidades
 
----
+Exibição de Cartazes: Pôsteres oficiais de cada produção.
 
-## 📋 O que o Projeto Faz
+Sinopses Detalhadas: Resumos da trama de cada filme.
 
-A aplicação apresenta uma curadoria dos principais lançamentos cinematográficos de novembro e dezembro de 2026 (*Godzilla Minus Zero*, *Ebenezer e os Fantasmas do Natal*, *Jogos Vorazes: Amanhecer na Colheita* e *Vingadores: Doutor Destino*), reunindo em um só lugar:
+Trailers Integrados: Players de vídeo incorporados diretamente do YouTube (<iframe>).
 
-* **Cartazes ilustrativos** e **sinopses completas**.
-* **Elenco principal** organizado em listas estruturadas.
-* **Trailers** incorporados para visualização direta na página.
-* **Datas de estreia** e **período em cartaz**.
-* **Player de áudio nativo** com a narração da sinopse de cada produção.
+Elenco Principal: Lista dos atores de destaque de cada obra.
 
----
+Cronologia: Datas de lançamento e período em cartaz.
 
-## 🛠️ Tecnologias e Tomada de Decisão
+Acessibilidade / Áudio: Player de áudio nativo (<audio>) com a sinopse narrada para cada título.
 
-* **HTML5**
-* **CSS3**
+🎬 Filmes Catalogados
 
-### Por que optei por HTML5 e CSS3 puros?
-Decidi construir este projeto **sem depender de frameworks ou bibliotecas externas**. Acredito que dominar os fundamentos nativos da web é essencial antes de abstrair código com ferramentas avançadas. Essa escolha técnica garante:
-1. **Domínio total da base:** Compreensão real de como o navegador renderiza tabelas, mídias e estilos.
-2. **Performance e leveza:** Carregamento instantâneo, sem arquivos de terceiros desnecessários.
-3. **Código limpo e manutenível:** Controle direto sobre a semântica e a estilização.
+Star Wars: Episódio I – A Ameaça Fantasma (1999)
 
----
+Star Wars: Episódio II – Ataque dos Clones (2002)
 
-## ♿ Boas Práticas: HTML Semântico e Acessibilidade (`aria-label`)
+Star Wars: Episódio III – A Vingança dos Sith (2005)
 
-Durante o desenvolvimento, priorizei a qualidade estrutural do código pensando tanto em motores de busca (SEO) quanto na experiência de usuários que dependem de tecnologias assistivas:
+Próximos Lançamentos: Star Wars: Starfighter (Previsão: Maio de 2027)
 
-* **HTML Semântico:** Evitei o uso excessivo de `<div>` genéricas, empregando tags com significado real para o navegador — como cabeçalhos, seções temáticas, listas (`<ul>`, `<li>`), reprodutores nativos (`<audio>`) e tabelas estruturadas (`<table>`, `<thead>`, `<tbody>`, `<th>`, `<td>`) usadas exclusivamente para dados tabulares.
-* **Acessibilidade com `aria-label`:** Além de preencher os textos alternativos (`alt`) nas imagens dos cartazes, utilizei o atributo **`aria-label`** para dar contexto claro a leitores de tela. Isso permite que usuários com deficiência visual identifiquem facilmente a qual filme pertence cada player de narração em áudio e diferenciem as seções de *Filmes em destaque* e *Lançamento especial*.
+🛠️ Tecnologias Utilizadas
 
----
+HTML5: Estruturação semântica (<header>, <main>, <table>, <thead>, <tbody>, <iframe>, <audio>).
 
-## 📁 Estrutura de Pastas
+CSS3: Estilização modularizada com:
 
-```text
-📦 catalogo-filmes-2026
- ┣ 📂 audios
- ┃ ┣ 📜 ebenezer.mp3
- ┃ ┣ 📜 godzilla.mp3
- ┃ ┣ 📜 jogos-vorazes.mp3
- ┃ ┗ 📜 vingadores.mp3
- ┣ 📜 index.html
- ┣ 📜 style.css
- ┗ 📜 README.md
-```
+CSS Custom Properties (Variáveis): Padronização de cores e fontes.
 
----
+Google Fonts: Utilização da fonte Anton para títulos de destaque.
 
-## 🚀 Como Executar Localmente
+Reset CSS: Padronização de margens e box-sizing entre diferentes navegadores.
 
-1. **Clone o repositório:**
-   ```bash
-   git clone https://github.com
-   ```
+📁 Estrutura de Pastas
 
-2. **Acesse a pasta do projeto:**
-   ```bash
-   cd catalogo-filmes-2026
-   ```
+├── index.html                  # Página principal com a estrutura da tabela
+└── src/
+    ├── audio/                  # Arquivos MP3 das sinopses narradas
+    │   ├── sinopse-star-wars-EP01.mp3
+    │   ├── sinopse-star-wars-EP02.mp3
+    │   ├── sinopse-star-wars-EP03.mp3
+    │   └── Sinopse-star-wars-starfighter.mp3
+    ├── css/                    # Folhas de estilo modulares
+    │   ├── design-system.css   # Variáveis de cores e importação de fontes
+    │   ├── main.css            # Estilos principais da página e da tabela
+    │   └── reset.css           # Reset de estilos padrão do navegador
+    └── img/
+        └── cartaz/             # Imagens dos pôsteres em formato .webp
+            ├── star-wars__EP01.webp
+            ├── star-wars__EP02.webp
+            ├── star-wars__EP03.webp
+            └── star-wars__StarFighter.webp
 
-3. **Abra no navegador:**
-   * Dê um duplo clique no arquivo `index.html`, ou
-   * Abra a pasta no **VS Code**, clique com o botão direito em `index.html` e selecione **"Open with Live Server"**.
 
----
+🚀 Como Executar o Projeto
 
-## 📬 Contato
+Por se tratar de um projeto front-end estático, não há necessidade de instalar dependências ou configurar servidores complexos:
 
-Estou em busca de oportunidades para aplicar e expandir meus conhecimentos em desenvolvimento web. Vamos conversar!
+Faça o clone ou o download deste repositório.
 
-* **LinkedIn:** [Seu Nome](https://linkedin.com)
-* **GitHub:** [@seu-usuario](https://github.com)
-* **E-mail:** seu.email@exemplo.com
+Certifique-se de que as pastas de mídia (src/img e src/audio) estejam nos caminhos corretos.
+
+Abra o arquivo index.html diretamente no seu navegador de preferência (Google Chrome, Firefox, Edge, etc.) ou utilize a extensão Live Server no VS Code.
+
+💡 Sugestões de Melhorias Futuras
+
+Corrigir pequenos detalhes de fechamento das tags <tbody> e </table> no HTML para garantir 100% de conformidade com a W3C.
+
+Adicionar textos descritivos no atributo alt das imagens dos cartazes para melhorar a acessibilidade e o SEO.
+
+Implementar responsividade (@media queries ou overflow-x: auto) para facilitar a visualização da tabela em dispositivos móveis.
