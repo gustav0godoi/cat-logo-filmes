@@ -1,0 +1,15 @@
+@import url('https://fonts.googleapis.com/css2?family=Anton&display=swap');
+
+
+:root {
+    /* body */
+    --color-bg:#FFF8DC;
+    /* Cores dos textos */
+    --color-primary: #FFD700;
+    --color-secondary: #FFFFFF;
+    --color-tertiary: #F8FFCD;
+    /* Cores do Background */
+    --bg-color-primary: #000000;
+    --bg-color-secondary: #00008B;
+    --border-color: #CCCCCC;
+}
